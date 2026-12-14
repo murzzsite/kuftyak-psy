@@ -1,0 +1,39 @@
+{
+  "siteName": "Владимир Куфтяк",
+  "siteUrl": "https://murzzsite.github.io/kuftyak-psy",
+  "lang": "ru",
+  "repo": "murzzsite/kuftyak-psy",
+  "ref": "QDLKV46CAQ",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "О повторяющихся сценариях, отношениях и транзактном анализе",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Владимир Куфтяк",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Договоримся о первой встрече",
+  "ctaText": "Первая встреча длится 70 минут: запрос, цель и примерное число встреч.",
+  "ctaButton": "Записаться",
+  "ctaUrl": "/#contact",
+  "disclaimer": "Статья носит информационный характер и не является диагнозом. Психологическая консультация не заменяет медицинскую помощь.",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "6cbbaa5aafa15a0f9eeb61afc0db0ac5",
+  "previewSecret": "5e94f59ebf4c93ef",
+  "theme": {
+    "accent": "var(--accent)",
+    "bg": "var(--bg)",
+    "surface": "var(--paper)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--ink2)",
+    "accent-soft": "color-mix(in srgb, var(--accent) 9%, #ffffff)"
+  }
+}

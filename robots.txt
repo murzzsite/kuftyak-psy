@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /kuftyak-psy/blog/preview/
+
+Sitemap: https://murzzsite.github.io/kuftyak-psy/sitemap.xml

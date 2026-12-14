@@ -1,0 +1,32 @@
+{
+  "site": "https://murzzsite.github.io/kuftyak-psy",
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "pervaya-vstrecha-s-psihologom",
+      "path": "articles/pervaya-vstrecha-s-psihologom.md",
+      "title": "Первая встреча с психологом: чего ждать и как подготовиться",
+      "description": "Что происходит на первой консультации, сколько она длится и стоит, что подготовить, о чём спросить и как понять, подходит ли специалист.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/kuftyak-psy/blog/preview/d56e26d454bb/pervaya-vstrecha-s-psihologom/"
+    },
+    {
+      "slug": "pochemu-povtoryayutsya-ssory",
+      "path": "articles/pochemu-povtoryayutsya-odni-i-te-zhe-ssory.md",
+      "title": "Почему повторяются одни и те же ссоры и как выйти из круга",
+      "description": "Один и тот же спор с тем же финалом. Как транзактный анализ объясняет повторы, как заметить свой автоматический ход и что попробовать вместо него.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/kuftyak-psy/blog/preview/dd840e3ca15a/pochemu-povtoryayutsya-ssory/"
+    },
+    {
+      "slug": "strogiy-vnutrenniy-kritik",
+      "path": "articles/strogiy-vnutrenniy-kritik.md",
+      "title": "Внутренний критик и синдром самозванца: как перестать быть к себе жестоким",
+      "description": "Внутренний голос ругает за любую ошибку, не отпускает синдром самозванца. Как это объясняет транзактный анализ и как укрепить взрослую позицию.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/kuftyak-psy/blog/preview/81c336d14601/strogiy-vnutrenniy-kritik/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
