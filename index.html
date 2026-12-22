@@ -8,6 +8,8 @@
 <meta property="og:title" content="Владимир Куфтяк — выйти из замкнутого круга">
 <meta property="og:description" content="Психолог, коуч, директор АНО «Решение». Бережно и точно. Москва и онлайн.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://psy-reshenie.ru/">
+<meta property="og:url" content="https://psy-reshenie.ru/">
 <meta name="theme-color" content="#EEF2F1">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -318,6 +320,7 @@
       <label class="field"><span>Телефон или Telegram</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7" required></label>
       <label class="field"><span>С чем хотите прийти</span>
         <select name="request" id="reqSelect">
+          <option value="" selected>Предпочитаю обсудить при встрече</option>
           <option>Отношения и одиночество</option>
           <option>Тревога, самооценка, выгорание</option>
           <option>Тупик, «не своя жизнь»</option>
@@ -335,8 +338,8 @@
           <option value="review">Рецензия на заключение психолога, 7 000 ₽ в час</option>
         </select>
       </label>
-      <label class="field"><span>Если хотите, коротко о запросе</span><textarea name="message" rows="3"></textarea></label>
-      <label class="check"><input type="checkbox" name="consent" required><span>Согласие на обработку данных по <a href="privacy.html">политике конфиденциальности</a></span></label>
+      <label class="field"><span>Комментарий к записи (необязательно)</span><textarea name="message" rows="3" placeholder="Например, когда удобно созвониться. Подробности личной ситуации обсудим на встрече."></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" required><span><a href="consent.html">Даю согласие на обработку персональных данных</a>. <a href="privacy.html">Политика конфиденциальности</a></span></label>
       <button class="btn btn--wide" type="submit" data-magnetic><span>Отправить заявку</span></button>
       <p class="form__note" id="formNote" role="status"></p>
     </form>
