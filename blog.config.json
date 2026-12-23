@@ -19,7 +19,7 @@
   "ctaUrl": "/#contact",
   "disclaimer": "Статья носит информационный характер и не является диагнозом. Психологическая консультация не заменяет медицинскую помощь.",
   "telegramNotify": true,
-  "cadenceDays": 7,
+  "cadenceDays": 3,
   "homeLatest": 3,
   "staticPages": [
     "/",

@@ -3,6 +3,70 @@
   "updated": "2026-12-23",
   "awaiting": [
     {
+      "slug": "ny2027-01",
+      "path": "articles/ny2027-01.md",
+      "title": "Почему трудно завершить повторяющуюся ссору",
+      "description": "Заметьте повторяющиеся обстоятельства, собственные реакции и то, что хочется обсудить иначе.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/eeba81106c62/ny2027-01/"
+    },
+    {
+      "slug": "ny2027-02",
+      "path": "articles/ny2027-02.md",
+      "title": "Как услышать внутреннего критика",
+      "description": "Обратите внимание на привычные фразы к себе и обстоятельства, в которых они появляются.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/6f594ef578d0/ny2027-02/"
+    },
+    {
+      "slug": "ny2027-03",
+      "path": "articles/ny2027-03.md",
+      "title": "Как проходит первая встреча с психологом",
+      "description": "Уточните формат и время; на встрече можно обсудить запрос и ожидания без подготовки идеального рассказа.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/564be102090a/ny2027-03/"
+    },
+    {
+      "slug": "ny2027-04",
+      "path": "articles/ny2027-04.md",
+      "title": "Как говорить о разногласиях",
+      "description": "Попробуйте формулировать наблюдения и свои переживания, оставляя пространство для ответа другого.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/b86c914fca83/ny2027-04/"
+    },
+    {
+      "slug": "ny2027-05",
+      "path": "articles/ny2027-05.md",
+      "title": "Праздничные встречи и границы",
+      "description": "Заранее подумайте о темах и ситуациях, в которых требуется личное пространство.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/95421c3812e2/ny2027-05/"
+    },
+    {
+      "slug": "ny2027-06",
+      "path": "articles/ny2027-06.md",
+      "title": "Ожидания от себя в новом году",
+      "description": "Отметьте реальные возможности и выберите небольшие посильные планы.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/4207be4b165d/ny2027-06/"
+    },
+    {
+      "slug": "ny2027-07",
+      "path": "articles/ny2027-07.md",
+      "title": "Когда сложно просить поддержку",
+      "description": "Подумайте, кому комфортно обратиться и какой именно помощи хотелось бы.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/487f1ba8208f/ny2027-07/"
+    },
+    {
+      "slug": "ny2027-08",
+      "path": "articles/ny2027-08.md",
+      "title": "Что обсудить на консультации об отношениях",
+      "description": "Можно описать повторяющуюся ситуацию, важные обстоятельства и желаемые изменения без самообвинения.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://psy-reshenie.ru/blog/preview/91767b6f3d8b/ny2027-08/"
+    },
+    {
       "slug": "pervaya-vstrecha-s-psihologom",
       "path": "articles/pervaya-vstrecha-s-psihologom.md",
       "title": "Первая встреча с психологом: что будет, если решитесь прийти",
