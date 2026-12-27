@@ -1,6 +1,6 @@
 {
   "site": "https://psy-reshenie.ru",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "awaiting": [
     {
       "slug": "ny2027-01",
@@ -69,17 +69,18 @@
   ],
   "scheduled": [
     {
-      "slug": "pochemu-povtoryayutsya-ssory",
-      "title": "Почему мы снова и снова ссоримся об одном и том же",
-      "date": "2026-12-27"
-    },
-    {
       "slug": "strogiy-vnutrenniy-kritik",
       "title": "Когда внутренний голос ругает вас строже, чем кто угодно",
       "date": "2026-12-30"
     }
   ],
   "published": [
+    {
+      "slug": "pochemu-povtoryayutsya-ssory",
+      "title": "Почему мы снова и снова ссоримся об одном и том же",
+      "url": "https://psy-reshenie.ru/blog/pochemu-povtoryayutsya-ssory/",
+      "date": "2026-12-27"
+    },
     {
       "slug": "pervaya-vstrecha-s-psihologom",
       "title": "Первая встреча с психологом: что будет, если решитесь прийти",
