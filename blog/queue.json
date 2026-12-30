@@ -1,6 +1,6 @@
 {
   "site": "https://psy-reshenie.ru",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "awaiting": [
     {
       "slug": "ny2027-01",
@@ -67,14 +67,14 @@
       "preview_url": "https://psy-reshenie.ru/blog/preview/91767b6f3d8b/ny2027-08/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "strogiy-vnutrenniy-kritik",
       "title": "Когда внутренний голос ругает вас строже, чем кто угодно",
+      "url": "https://psy-reshenie.ru/blog/strogiy-vnutrenniy-kritik/",
       "date": "2026-12-30"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "pochemu-povtoryayutsya-ssory",
       "title": "Почему мы снова и снова ссоримся об одном и том же",
