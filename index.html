@@ -328,7 +328,7 @@
     <form class="form" id="leadForm" data-reveal novalidate>
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <label class="field"><span>Как к вам обращаться</span><input type="text" name="name" autocomplete="given-name" required></label>
-      <label class="field"><span>Телефон или Telegram</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7" required></label>
+      <label class="field"><span>Телефон или Telegram</span><input type="text" inputmode="text" autocapitalize="none" spellcheck="false" name="phone" autocomplete="tel" placeholder="+7 или @ник" required></label>
       <label class="field"><span>С чем хотите прийти</span>
         <select name="request" id="reqSelect">
           <option>Отношения и одиночество</option>
@@ -410,6 +410,6 @@
 </footer>
 
 <script src="motion.js" defer></script>
-<script src="script.js" defer></script>
+<script src="script.js?v=3b3475ed56" defer></script>
 <script src="cookie.js" defer></script></body>
 </html>

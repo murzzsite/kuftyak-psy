@@ -51,8 +51,9 @@ function withChecklistSource(lead) {
   }
 
   /* phone mask (ник Telegram оставляем) */
-  $$('input[type="tel"]').forEach(input => input.addEventListener('input', e => {
+  $$('input[type="tel"], #leadForm input[name="phone"]').forEach(input => input.addEventListener('input', e => {
     const raw = e.target.value;
+    if (/^\s*\+(?:$|[0-689])/.test(raw)) return;
     if (/[a-zA-Zа-яА-Я@]/.test(raw)) return;
     let v = raw.replace(/\D/g, '');
     if (!v) { e.target.value = ''; return; }
@@ -271,6 +272,27 @@ function withChecklistSource(lead) {
   const form = $('#leadForm'), note = $('#formNote');
   form?.addEventListener('submit', async e => {
     e.preventDefault();
+    {
+      const fields = e.currentTarget.elements;
+      if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
+      const feedback = document.getElementById('formNote');
+      const contactField = fields.phone;
+      const value = contactField.value.trim();
+      const digits = value.replace(/\D/g, '');
+      const phone = /^\+?[\d\s().–—-]+$/.test(value) && digits.length >= 8 && digits.length <= 15
+        && (!/^\+7/.test(value) || digits.length === 11);
+      const handle = /[\p{L}]/u.test(value) && value.length >= 3 && !/^(?:https?:\/\/)?t\.me\/?$/i.test(value);
+      if (!fields.name.value.trim()) {
+        feedback.textContent = 'Укажите, как к вам обращаться.';
+        fields.name.focus();
+        return;
+      }
+      if (!phone && !handle) {
+        feedback.textContent = 'Укажите полный номер телефона или ник в Telegram.';
+        contactField.focus();
+        return;
+      }
+    }
     const btn = form.querySelector('button[type="submit"]'), label = btn.firstElementChild || btn, orig = label.textContent;
     const fd = new FormData(form), payload = {};
     fd.forEach((v, k) => { payload[k] = v; });
