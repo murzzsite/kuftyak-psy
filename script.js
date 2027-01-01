@@ -270,8 +270,25 @@ function withChecklistSource(lead) {
 
   /* ---------- FORM → Worker → Telegram ---------- */
   const form = $('#leadForm'), note = $('#formNote');
+  let sendingLead = false;
+  async function submitLead(options) {
+    const request = new AbortController();
+    const deadline = setTimeout(() => request.abort(), 15000);
+    sendingLead = true;
+    try {
+      const response = await fetch(LEAD_ENDPOINT, { ...options, signal: request.signal });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const receipt = await response.json();
+      if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
+    } finally {
+      clearTimeout(deadline);
+      sendingLead = false;
+    }
+  }
+
   form?.addEventListener('submit', async e => {
     e.preventDefault();
+    if (sendingLead) return;
     {
       const fields = e.currentTarget.elements;
       if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
@@ -303,15 +320,14 @@ function withChecklistSource(lead) {
     payload.format = fmtSelect.options[fmtSelect.selectedIndex].textContent;
     btn.disabled = true; label.textContent = 'Отправляем…'; note.textContent = '';
     try {
-      const resp = await fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(payload)) });
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      await submitLead({ method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(withChecklistSource(payload)) });
       label.textContent = 'Заявка отправлена';
       note.textContent = 'Спасибо! Я свяжусь с вами и предложу время.';
       form.reset();
     } catch (err) {
       console.error(err);
-      label.textContent = 'Не отправилось';
-      note.textContent = 'Не получилось отправить. Попробуйте ещё раз или напишите в Telegram.';
+      label.textContent = 'Нет подтверждения';
+      note.textContent = 'Не удалось подтвердить отправку. Данные остались в форме. Попробуйте ещё раз или напишите в Telegram.';
     } finally {
       setTimeout(() => { label.textContent = orig; btn.disabled = false; }, 3500);
     }
